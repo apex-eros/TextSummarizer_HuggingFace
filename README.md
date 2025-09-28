@@ -41,7 +41,7 @@ pip install -r requirements.txt
 
 Run training & evaluation:
 
-python summarizer.py
+python Text_Summarizer_HuggingFace.ipynb
 
 Usage
 
