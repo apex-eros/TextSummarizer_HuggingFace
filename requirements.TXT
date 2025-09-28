@@ -1,0 +1,11 @@
+torch
+transformers[sentencepiece]
+datasets
+sacrebleu
+rouge-score
+evaluate
+nltk
+tqdm
+pandas
+matplotlib
+py7zr
